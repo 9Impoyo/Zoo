@@ -1,0 +1,28 @@
+# Файлы компиляции
+*.class
+*.jar
+*.war
+*.ear
+
+# Файлы сборки
+/target/
+/build/
+/out/
+/bin/
+
+# Файлы IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+
+# Логи
+*.log
+
+# Файлы настроек
+*.properties
+*.config
